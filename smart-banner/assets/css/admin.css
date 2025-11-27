@@ -1,0 +1,43 @@
+/**
+ * Estilos para el área de administración del plugin Smart Banner
+ */
+
+/* Mejorar la presentación del formulario */
+.smart-banner-admin-wrap {
+    max-width: 1200px;
+}
+
+/* Estilo para los color pickers */
+.color-picker {
+    max-width: 100px;
+}
+
+/* Campos de formulario */
+.form-table th {
+    width: 200px;
+}
+
+.form-table td input[type="text"],
+.form-table td input[type="url"],
+.form-table td input[type="number"],
+.form-table td textarea,
+.form-table td select {
+    font-size: 14px;
+}
+
+/* Checkboxes */
+.form-table td input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Descripciones de ayuda */
+.form-table td p.description {
+    margin-top: 8px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Botón de guardar */
+.submit {
+    padding-top: 10px;
+}

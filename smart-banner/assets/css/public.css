@@ -1,0 +1,172 @@
+/**
+ * Estilos para el banner público
+ */
+
+.smart-banner {
+    position: fixed;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 9999;
+    padding: 15px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    animation: slideIn 0.3s ease-out;
+}
+
+.smart-banner-top {
+    top: 0;
+}
+
+.smart-banner-bottom {
+    bottom: 0;
+}
+
+.smart-banner-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.smart-banner-content {
+    flex: 1;
+}
+
+.smart-banner-text {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.smart-banner-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.smart-banner-button {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 2px solid currentColor;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.smart-banner-button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.smart-banner-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.smart-banner-close:hover {
+    opacity: 1;
+}
+
+.smart-banner-close span {
+    display: block;
+}
+
+/* Animaciones */
+@keyframes slideIn {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.smart-banner-bottom {
+    animation-name: slideInBottom;
+}
+
+@keyframes slideInBottom {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.smart-banner.hiding {
+    animation: slideOut 0.3s ease-out forwards;
+}
+
+.smart-banner-bottom.hiding {
+    animation: slideOutBottom 0.3s ease-out forwards;
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+}
+
+@keyframes slideOutBottom {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .smart-banner {
+        padding: 12px 15px;
+    }
+
+    .smart-banner-container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .smart-banner-text {
+        font-size: 14px;
+    }
+
+    .smart-banner-button {
+        padding: 6px 15px;
+        font-size: 14px;
+    }
+
+    .smart-banner-close {
+        font-size: 24px;
+        width: 25px;
+        height: 25px;
+    }
+}
